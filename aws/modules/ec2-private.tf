@@ -14,5 +14,3 @@ module "ec2_private" {
   vpc_security_group_ids = [module.private_sg.security_group_id]
 
 }
-
-
